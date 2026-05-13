@@ -79,6 +79,8 @@ HTTP redirect server started on http://localhost:8080
 HTTPS server started on https://localhost:8443
 ```
 
+![](misc/server%20start.png)
+
 ## Быстрая проверка работоспособности
 
 ### 1. Проверка здоровья сервиса
